@@ -1,7 +1,5 @@
 package polymorphism;
 
-import javafx.scene.Parent;
-
 public class Child extends RunTimePolymorphism {
 
     public void m1(){

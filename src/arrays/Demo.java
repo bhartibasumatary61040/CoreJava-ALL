@@ -22,6 +22,7 @@ public class Demo {
         //advance for loop
 
         for( String var: names){
+
             System.out.println( " ADVANCE LOOP "+var);
         }
     }
